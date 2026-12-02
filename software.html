@@ -196,15 +196,20 @@
       <div>
         <div class="ic">🍎</div>
         <h3>S68 Driver — macOS</h3>
-        <span class="ver">b1039-en · macOS 12 Monterey or later · Signed &amp; notarized by Apple</span>
+        <span class="ver">b1040-en · macOS 12 Monterey or later · Signed &amp; notarized by Apple</span>
         <p>Unlock the full power of your S68 magnetic switch keyboard. Configure per-key actuation points, rapid trigger, DKS / MT / TGL advanced key actions, macros, and full RGB lighting — plus a built-in travel visualizer — all from one native macOS app.</p>
         <div class="dl-meta">
           <span>🖥 Apple silicon (M1–M4) &amp; Intel</span>
           <span>💾 22.0 MB (Silicon) / 16.8 MB (Intel)</span>
-          <span>📅 2026-12-01</span>
+          <span>📅 2026-12-02</span>
           <span>✅ Signed &amp; notarized by Apple</span>
         </div>
         <div class="changelog">
+          <b>What's new in b1040:</b>
+          <ul>
+            <li><b>Fixed newly edited RT keys not restoring after power loss</b> — trigger parameters are now cached before the local backup is written, so the latest D-key and other per-key settings replay correctly after replug or reboot</li>
+            <li>Added an automatic .bak backup of the trigger configuration and a clear warning if a saved key is missing its parameters</li>
+          </ul>
           <b>What's new in b1039:</b>
           <ul>
             <li><b>Trigger settings now survive replug &amp; reboot</b> — RT / per-key / dynamic trigger configs are backed up locally and automatically restored to the keyboard on every connect (works around firmware flash not persisting trigger data)</li>
@@ -225,7 +230,7 @@
         </div>
         <details class="sha">
           <summary>SHA-256 checksums</summary>
-          <code>Apple silicon · dcda2518c647d1cae3a0d66d80b48f502a48b37fabc82fe1c13b0071137b7e5c<br><br>Intel · edb85f65a511d6a5c3d1b3fa85e2dfe832bf4b53abbe96282314a09102f7ab83</code>
+          <code>Apple silicon · 639922b5f164b000706f0f10ac29aeb15919eaefe9cf03de7fb24021e24523dc<br><br>Intel · 78ae4c8afa31bc8a23ea5dd102e9b744426f1faad63b0e3d2904549ab6e49127</code>
         </details>
       </div>
       <div class="dl-actions">
