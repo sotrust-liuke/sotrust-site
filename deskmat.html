@@ -35,6 +35,9 @@
 .set ul{list-style:none;margin:0;padding:0}
 .set li{font-size:12.5px;color:var(--muted);padding:3px 0;border-bottom:1px solid rgba(120,160,255,.07)}
 .set li b{color:var(--text);font-weight:600}
+.set .price{font-size:17px;font-weight:800;margin:10px 0 2px}
+.set .asin{font-size:11px;color:var(--muted);margin-bottom:10px;letter-spacing:.3px}
+.set .btn{display:inline-flex;align-items:center;justify-content:center;width:100%;font-size:12.5px;padding:8px 10px;border-radius:10px}
 .faq{max-width:860px;margin:20px auto 0}
 .faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
 .faq summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--text)}
@@ -57,13 +60,22 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Product",
+  "@type": "ProductGroup",
   "name": "SOTRUST Desk Mats (SPEED & CONTROL Surfaces)",
   "brand": {"@type": "Brand", "name": "SOTRUST"},
   "description": "Woven desk mats in six designs, each available in a SPEED (fast glide) or CONTROL (precise stops) surface. 3 mm thick, stitched edges, natural rubber base, hand washable, ships rolled and lies flat within 24 hours.",
   "category": "Desk Pad / Mouse Pad",
   "image": "https://www.sotrust.net/assets/products/deskmat/main-g.webp",
   "url": "https://www.sotrust.net/deskmat",
+  "hasVariant": [
+    {"@type": "Product", "name": "SOTRUST Small Mousepad 3-Pack A — Black/White Topographic, Pink Clouds (Control-Pref)", "sku": "DM-A", "image": "https://www.sotrust.net/assets/products/deskmat/main-a.webp", "offers": {"@type": "Offer", "sku": "DM-A", "price": "15.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTW41SD"}},
+    {"@type": "Product", "name": "SOTRUST Small Mousepad 3-Pack B — Japanese Wave, Mountain Adventure, Botanical (Speed-Pref)", "sku": "DM-B", "image": "https://www.sotrust.net/assets/products/deskmat/main-b.webp", "offers": {"@type": "Offer", "sku": "DM-B", "price": "15.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTHSVL7"}},
+    {"@type": "Product", "name": "SOTRUST Large Desk Mat C — Botanical Leaves (Control)", "sku": "DM-C", "image": "https://www.sotrust.net/assets/products/deskmat/main-c.webp", "offers": {"@type": "Offer", "sku": "DM-C", "price": "16.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTR1HTK"}},
+    {"@type": "Product", "name": "SOTRUST Large Desk Mat D — Pink Clouds & Stars (Control)", "sku": "DM-D", "image": "https://www.sotrust.net/assets/products/deskmat/main-d.webp", "offers": {"@type": "Offer", "sku": "DM-D", "price": "16.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTTXGW3"}},
+    {"@type": "Product", "name": "SOTRUST Large Desk Mat E — Japanese Wave (Speed)", "sku": "DM-E", "image": "https://www.sotrust.net/assets/products/deskmat/main-e.webp", "offers": {"@type": "Offer", "sku": "DM-E", "price": "16.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTPP1NV"}},
+    {"@type": "Product", "name": "SOTRUST Large Desk Mat F — Mountain Adventure (Speed)", "sku": "DM-F", "image": "https://www.sotrust.net/assets/products/deskmat/main-f.webp", "offers": {"@type": "Offer", "sku": "DM-F", "price": "16.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVTW63J7"}},
+    {"@type": "Product", "name": "SOTRUST Large Desk Mat 2-Pack G — Black + White Topographic (Speed + Control)", "sku": "DM-G", "image": "https://www.sotrust.net/assets/products/deskmat/main-g.webp", "offers": {"@type": "Offer", "sku": "DM-G", "price": "25.00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://www.amazon.com/dp/B0HVPTDWL"}}
+  ],
   "additionalProperty": [
     {"@type": "PropertyValue", "name": "Sizes", "value": "Large 31.5 × 11.8 in (80 × 30 cm); Small 11.8 × 9.8 in (30 × 25 cm)"},
     {"@type": "PropertyValue", "name": "Thickness", "value": "3 mm (0.12 in)"},
@@ -109,10 +121,11 @@
     <h2 style="font-size:28px;margin:16px 0 10px">Pick the feel. Match your setup.</h2>
     <p style="color:var(--muted);margin-bottom:8px">SPEED is woven for fast tracking and flick shots. CONTROL uses a more textured weave for steady aiming and precise work. Combo sets include both surfaces, so you can switch styles without changing your setup. Every design is verified with an inclined-plane release test before shipping.</p>
     <div class="cta-strip">
-      <a href="/contact" class="btn primary">Request a Quote</a>
+      <a href="https://www.amazon.com/dp/B0HVPTDWL" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a>
+      <a href="#sets" class="btn primary">Shop the 7 Sets</a>
       <a href="assets/certs/DESKMAT-Prop65.pdf" target="_blank" class="btn ghost">📋 Prop 65 test report</a>
     </div>
-    <p style="color:var(--muted);font-size:13px;margin-top:14px">Launching on Amazon — wholesale &amp; retail inquiries welcome.</p>
+    <p style="color:var(--muted);font-size:13px;margin-top:14px">Now live on Amazon — 7 sets (A–G), $15–25. Wholesale &amp; retail inquiries welcome.</p>
   </div>
 </section>
 
@@ -190,14 +203,14 @@
       <div class="eyebrow">7 Launch Sets (A–G)</div>
       <h2>Choose your set</h2>
     </div>
-    <div class="set-grid">
-      <div class="set"><span class="letter">A</span><h4>Small 3-Pack · Control-Pref</h4><div class="sz">11.8 × 9.8 in × 3</div><ul><li><b>Black Topo</b> — Speed</li><li><b>White Topo</b> — Control</li><li><b>Pink Clouds</b> — Control</li></ul></div>
-      <div class="set"><span class="letter">B</span><h4>Small 3-Pack · Speed-Pref</h4><div class="sz">11.8 × 9.8 in × 3</div><ul><li><b>Japanese Wave</b> — Speed</li><li><b>Mountain</b> — Speed</li><li><b>Botanical</b> — Control</li></ul></div>
-      <div class="set"><span class="letter">C</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Botanical Leaves</b> — Control</li></ul></div>
-      <div class="set"><span class="letter">D</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Pink Clouds &amp; Stars</b> — Control</li></ul></div>
-      <div class="set"><span class="letter">E</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Japanese Wave</b> — Speed</li></ul></div>
-      <div class="set"><span class="letter">F</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Mountain Adventure</b> — Speed</li></ul></div>
-      <div class="set"><span class="letter">G</span><h4>Large 2-Pack · Speed + Control</h4><div class="sz">31.5 × 11.8 in × 2</div><ul><li><b>Black Topo</b> — Speed</li><li><b>White Topo</b> — Control</li></ul></div>
+    <div class="set-grid" id="sets">
+      <div class="set"><span class="letter">A</span><h4>Small 3-Pack · Control-Pref</h4><div class="sz">11.8 × 9.8 in × 3</div><ul><li><b>Black Topo</b> — Speed</li><li><b>White Topo</b> — Control</li><li><b>Pink Clouds</b> — Control</li></ul><div class="price">$15.00</div><div class="asin">ASIN B0HVTW41SD</div><a href="https://www.amazon.com/dp/B0HVTW41SD" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">B</span><h4>Small 3-Pack · Speed-Pref</h4><div class="sz">11.8 × 9.8 in × 3</div><ul><li><b>Japanese Wave</b> — Speed</li><li><b>Mountain</b> — Speed</li><li><b>Botanical</b> — Control</li></ul><div class="price">$15.00</div><div class="asin">ASIN B0HVTHSVL7</div><a href="https://www.amazon.com/dp/B0HVTHSVL7" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">C</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Botanical Leaves</b> — Control</li></ul><div class="price">$16.00</div><div class="asin">ASIN B0HVTR1HTK</div><a href="https://www.amazon.com/dp/B0HVTR1HTK" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">D</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Pink Clouds &amp; Stars</b> — Control</li></ul><div class="price">$16.00</div><div class="asin">ASIN B0HVTTXGW3</div><a href="https://www.amazon.com/dp/B0HVTTXGW3" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">E</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Japanese Wave</b> — Speed</li></ul><div class="price">$16.00</div><div class="asin">ASIN B0HVTPP1NV</div><a href="https://www.amazon.com/dp/B0HVTPP1NV" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">F</span><h4>Large Single</h4><div class="sz">31.5 × 11.8 in</div><ul><li><b>Mountain Adventure</b> — Speed</li></ul><div class="price">$16.00</div><div class="asin">ASIN B0HVTW63J7</div><a href="https://www.amazon.com/dp/B0HVTW63J7" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
+      <div class="set"><span class="letter">G</span><h4>Large 2-Pack · Speed + Control</h4><div class="sz">31.5 × 11.8 in × 2</div><ul><li><b>Black Topo</b> — Speed</li><li><b>White Topo</b> — Control</li></ul><div class="price">$25.00</div><div class="asin">ASIN B0HVPTDWL</div><a href="https://www.amazon.com/dp/B0HVPTDWL" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy on Amazon</span></a></div>
     </div>
     <div class="big-shot"><img src="assets/products/deskmat/shared-03-sets.webp" alt="Shop the sets — 7 variants A to G"></div>
   </div>
@@ -274,10 +287,11 @@
 
 <section class="sec">
   <div class="wrap" style="text-align:center">
-    <h2 style="font-size:30px;margin-bottom:12px">Ready to stock the Desk Mats?</h2>
-    <p style="color:var(--muted);margin-bottom:28px">Launching on Amazon. Wholesale, retail, and esports inquiries welcome — custom set mixes available for channels.</p>
+    <h2 style="font-size:30px;margin-bottom:12px">Ready to upgrade your desk?</h2>
+    <p style="color:var(--muted);margin-bottom:28px">All 7 sets are live on Amazon — $15 small 3-packs, $16 large singles, $25 Speed + Control 2-pack. Wholesale and esports inquiries welcome.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
-      <a href="/contact" class="btn primary">Request a Quote →</a>
+      <a href="https://www.amazon.com/dp/B0HVPTDWL" target="_blank" rel="noopener" class="btn amazon"><span class="amz">🛒 Buy the 2-Pack on Amazon</span></a>
+      <a href="#sets" class="btn primary">Browse All 7 Sets →</a>
       <a href="assets/certs/DESKMAT-Prop65.pdf" target="_blank" class="btn ghost">📋 Prop 65 test report</a>
     </div>
   </div>
